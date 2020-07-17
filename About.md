@@ -23,4 +23,4 @@ This project will encourage our
 * Practical experience for the resume
 
 ***
-__We have no plans to market our service. 
+_We have no plans to market our service._
