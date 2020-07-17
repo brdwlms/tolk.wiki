@@ -23,5 +23,4 @@ This project will encourage our
 * Practical experience for the resume
 
 ***
-
-Until a functional prototype is made, We have no plans to market our service. 
+__We have no plans to market our service. 
